@@ -37,6 +37,7 @@ namespace taranchuk_nomadcrafting
         private static RecipeDef CloneRecipe(RecipeDef recipe)
         {
             var newRecipe = recipe.Clone();
+            newRecipe.recipeUsers = new List<ThingDef>();
             newRecipe.fixedIngredientFilter = newRecipe.defaultIngredientFilter = null;
             newRecipe.ingredients = null;
             newRecipe.shortHash = 0;
