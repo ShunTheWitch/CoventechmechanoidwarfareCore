@@ -749,6 +749,8 @@ namespace taranchuk_lasers
                     cells.AddRange(GenRadial.RadialCellsAround(cell, LaserProperties.explosionRadius, true));
                 }
             }
+            var launcherSafeRect = launcher.OccupiedRect().ExpandedBy(1);
+            cells.RemoveWhere(launcherSafeRect.Contains);
             return cells.ToList();
         }
 
@@ -788,6 +790,7 @@ namespace taranchuk_lasers
         private HashSet<IntVec3> GetImpactCells(bool includeCellsAcrossBeamLine)
         {
             var allCellsImpact = new HashSet<IntVec3>();
+            var launcherSafeRect = launcher.OccupiedRect().ExpandedBy(1);
             allCellsImpact.AddRange(GenRadial.RadialCellsAround(ExactPosition.ToIntVec3(), LaserProperties.beamWidth, true));
             if (includeCellsAcrossBeamLine)
             {
@@ -804,6 +807,7 @@ namespace taranchuk_lasers
                     }
                 }
             }
+            allCellsImpact.RemoveWhere(launcherSafeRect.Contains);
             return allCellsImpact;
         }
 
