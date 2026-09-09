@@ -141,7 +141,7 @@ namespace ApparelSwitch
 			newApparel.Notify_ColorChanged();
 		}
 
-		public override IEnumerable<Gizmo> CompGetGizmosExtra()
+		public override IEnumerable<Gizmo> CompGetWornGizmosExtra()
 		{
 			foreach (var apparelSwitchOption in Props.apparelToSwitch)
 			{
