@@ -1,13 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>CVN Mechanoid Warfare Core</name>
+  <name>Coventech flight and expansion Core</name>
   <packageId>ShunTheWitch.CVNmechanoidwarfarecore</packageId>
   <author>ShunTheWitch</author>
   <url>https://steamcommunity.com/sharedfiles/filedetails/?id=3047564391</url>
-  <description>Coventech Mechanoid Warfare Core</description>
+  <description>Coventech flight and expansion Core</description>
   <supportedVersions>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>
