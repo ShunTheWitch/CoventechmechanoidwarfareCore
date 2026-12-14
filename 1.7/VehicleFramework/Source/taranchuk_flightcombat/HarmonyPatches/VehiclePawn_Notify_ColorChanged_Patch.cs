@@ -11,7 +11,7 @@ namespace taranchuk_flightcombat
             var comp = __instance.GetComp<CompFlightMode>();
             if (comp != null && comp.Props.flightGraphicData != null) 
             {
-                comp.cachedFlightGraphic = null;
+                comp.DestroyFlightGraphic();
             }
         }
     }

@@ -13,6 +13,8 @@ namespace VehicleMechanitorControl
                 && (pawn.GetComp<CompMechanitorControl>()?.Props.canBeMechanitor ?? false))
             {
                 __result = true;
+                if (pawn.mechanitor is null)
+                    pawn.mechanitor = new Pawn_MechanitorTracker(pawn);
             }
         }
     }

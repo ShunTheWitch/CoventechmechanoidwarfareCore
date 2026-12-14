@@ -14,4 +14,7 @@
 	<CVN_ChaseMode_Elliptical>Elliptical</CVN_ChaseMode_Elliptical>
 	<CVN_FlightPattern_Around>orbit around</CVN_FlightPattern_Around>
 	<CVN_FlightPattern_Over>fly over</CVN_FlightPattern_Over>
+	<CVN_Land>Designate landing</CVN_Land>
+	<CVN_LandDesc>Designate a landing spot for the vehicle. First select the touchdown point, then the runway start.</CVN_LandDesc>
+	<CVN_CannotLand_Obstacles>Cannot land. Obstacles on the runway.</CVN_CannotLand_Obstacles>
 </LanguageData>

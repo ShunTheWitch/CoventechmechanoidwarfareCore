@@ -15,6 +15,10 @@ namespace VehicleMechanitorControl
             {
                 hediff.RecacheBandNodes();
             }
+            if (mechanitor.mechanitor is null)
+            {
+                mechanitor.mechanitor = new Pawn_MechanitorTracker(mechanitor);
+            }
         }
     }
 }

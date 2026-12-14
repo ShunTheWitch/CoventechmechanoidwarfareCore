@@ -15,21 +15,9 @@ namespace taranchuk_flightcombat
         if (newThing is VehicleSkyfaller_Arriving skyfaller)
         {
             var comp = skyfaller.vehicle.GetComp<CompFlightMode>();
-            if (comp != null && PawnsArrivalModeWorker_Arrive_Patch.TryResolveRaidSpawnCenter(map, out var spawnPos))
-            {
-                newThing = skyfaller.vehicle;
-                if (GenAdj.OccupiedRect(spawnPos, newThing.Rotation, newThing.def.size)
-                    .InBoundsLocal(map) is false)
+                if (comp != null && Utils.TryFindRandomEdgeSpawnCellFor(skyfaller.vehicle.def, map, out var spawnPos))
                 {
-                    foreach (var cell in GenRadial.RadialCellsAround(spawnPos, 5, true))
-                    {
-                        if (GenAdj.OccupiedRect(cell, newThing.Rotation, newThing.def.size).InBoundsLocal(map))
-                        {
-                            spawnPos = cell;
-                            break;
-                        }
-                    }
-                }
+                    newThing = skyfaller.vehicle;
 
                 if (comp.flightMode == FlightMode.Flight)
                 {

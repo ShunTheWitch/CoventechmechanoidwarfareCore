@@ -15,6 +15,6 @@
         <li>/</li>
         <li>1.7</li>
         <li IfModActive="ShunTheWitch.CVNmechanoidnavalwarfare,ShunTheWitch.CVNupdatedmechanoidcombinedwarfare,ShunTheWitch.CVNDreamWarfare,ShunTheWitch.CVNLeviathansone,ShunTheWitch.CVNshotgunforcrab">Coven</li>
-        <li IfModActive="SmashPhil.VehicleFramework">1.6/VehicleFramework</li>
+        <li IfModActive="SmashPhil.VehicleFramework">1.7/VehicleFramework</li>
     </v1.7>
 </loadFolders>
