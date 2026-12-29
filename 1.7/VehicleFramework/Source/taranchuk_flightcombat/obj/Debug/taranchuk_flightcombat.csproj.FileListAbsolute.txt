@@ -1,0 +1,8 @@
+C:\Users\fkeye\OneDrive\Documents\taranchuk_flightcombat\obj\Debug\taranchuk_flightcombat.csproj.AssemblyReference.cache
+C:\Users\fkeye\OneDrive\Documents\taranchuk_flightcombat\obj\Debug\taranchuk_flightcombat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fkeye\OneDrive\Documents\taranchuk_flightcombat\obj\Debug\taranchuk_flightcombat.csproj.CoreCompileInputs.cache
+C:\Users\fkeye\OneDrive\Assemblies\taranchuk_flightcombat.deps.json
+C:\Users\fkeye\OneDrive\Assemblies\taranchuk_flightcombat.dll
+C:\Users\fkeye\OneDrive\Documents\taranchuk_flightcombat\obj\Debug\taranchuk_flightcombat.dll
+C:\Users\fkeye\OneDrive\Documents\taranchuk_flightcombat\obj\Debug\refint\taranchuk_flightcombat.dll
+C:\Users\fkeye\OneDrive\Documents\taranchuk_flightcombat\obj\Debug\ref\taranchuk_flightcombat.dll
