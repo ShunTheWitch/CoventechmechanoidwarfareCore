@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ohL4gNN1hGo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\fkeye\\OneDrive\\Documents\\taranchuk_flightcombat\\taranchuk_flightcombat.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\fkeye\\.nuget\\packages\\krafs.publicizer\\2.3.2\\krafs.publicizer.2.3.2.nupkg.sha512",
+    "C:\\Users\\fkeye\\.nuget\\packages\\krafs.rimworld.ref\\1.7.5041\\krafs.rimworld.ref.1.7.5041.nupkg.sha512",
+    "C:\\Users\\fkeye\\.nuget\\packages\\lib.harmony\\2.4.3\\lib.harmony.2.4.3.nupkg.sha512"
+  ],
+  "logs": []
+}

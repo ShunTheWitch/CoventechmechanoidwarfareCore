@@ -33,15 +33,15 @@
 
   <ItemGroup>
     <Reference Include="CoreLib">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3014915404\1.7\Assemblies\CoreLib.dll</HintPath>
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3522907382\1.7\Assemblies\CoreLib.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="SmashTools">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3014915404\1.7\Assemblies\SmashTools.dll</HintPath>
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3522907382\1.7\Assemblies\SmashTools.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Vehicles">
-      <HintPath>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3014915404\1.7\Assemblies\Vehicles.dll</HintPath>
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3522907382\1.7\Assemblies\Vehicles.dll</HintPath>
       <Private>False</Private>
     </Reference>
   </ItemGroup>
