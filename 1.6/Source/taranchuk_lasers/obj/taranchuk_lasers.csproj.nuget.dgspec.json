@@ -1,32 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "L:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore-main\\1.6\\Source\\taranchuk_lasers\\taranchuk_lasers.csproj": {}
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore\\1.6\\Source\\taranchuk_lasers\\taranchuk_lasers.csproj": {}
   },
   "projects": {
-    "L:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore-main\\1.6\\Source\\taranchuk_lasers\\taranchuk_lasers.csproj": {
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore\\1.6\\Source\\taranchuk_lasers\\taranchuk_lasers.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "L:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore-main\\1.6\\Source\\taranchuk_lasers\\taranchuk_lasers.csproj",
+        "projectUniqueName": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore\\1.6\\Source\\taranchuk_lasers\\taranchuk_lasers.csproj",
         "projectName": "taranchuk_lasers",
-        "projectPath": "L:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore-main\\1.6\\Source\\taranchuk_lasers\\taranchuk_lasers.csproj",
-        "packagesPath": "C:\\Users\\Lee\\.nuget\\packages\\",
-        "outputPath": "L:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore-main\\1.6\\Source\\taranchuk_lasers\\obj\\",
+        "projectPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore\\1.6\\Source\\taranchuk_lasers\\taranchuk_lasers.csproj",
+        "packagesPath": "C:\\Users\\fkeye\\.nuget\\packages\\",
+        "outputPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\CoventechmechanoidwarfareCore\\1.6\\Source\\taranchuk_lasers\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\Lee\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\fkeye\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net48"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -46,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.200"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net48": {
@@ -67,9 +60,15 @@
               "include": "Compile, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "target": "Package",
               "version": "[2.*, )"
+            },
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     }
